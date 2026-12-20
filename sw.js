@@ -1,6 +1,6 @@
 // Offline support: cache the whole game on first visit, then serve it from the cache.
 // Bump VERSION whenever any game file changes so devices pick up the new version.
-const VERSION = 'capy-quest-v1.7';
+const VERSION = 'capy-quest-v1.8';
 const FILES = ['./', './index.html', './style.css', './fonts.css', './questions.js', './art.js', './audio.js', './i18n.js', './fx.js', './moves.js', './modes.js', './minigames.js', './game.js',
   './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png'];
 
