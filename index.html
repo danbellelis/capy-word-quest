@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Capy's Word Quest</title>
+<meta name="claude:search" content="An educational English vocabulary and grammar game for kids, in Hebrew or English. A capybara hero travels through eight illustrated worlds and escapes predators by answering timed questions: picture words, letter unscrambling, present simple grammar and translation. Storybook-style browser game with levels, stars and unlockable outfits.">
+<meta name="theme-color" content="#F7C98E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <section class="screen" id="setup"></section>
+  <section class="screen" id="home"></section>
+  <section class="screen" id="map"></section>
+  <section class="screen" id="world"></section>
+  <section class="screen" id="play"></section>
+  <section class="screen" id="wardrobe"></section>
+  <section class="screen" id="settings"></section>
+</main>
+<div class="overlay" id="pauseOv"></div>
+<div class="overlay" id="clearOv"></div>
+<div class="overlay" id="overOv"></div>
+<div class="overlay" id="gateOv"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="questions.js"></script>
+<script src="art.js"></script>
+<script src="audio.js"></script>
+<script src="i18n.js"></script>
+<script src="fx.js"></script>
+<script src="moves.js"></script>
+<script src="modes.js"></script>
+  <script src="minigames.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
